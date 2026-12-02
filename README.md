@@ -15,7 +15,7 @@ instead of a new standalone repo each time.
 | [My LLM Judge Caught 1 of 41 Wrong Answers. One Line Fixed the Rest.](https://medium.com/@singhalpriyansh58/my-llm-judge-caught-1-of-41-wrong-answers-one-line-fixed-the-rest-54423e736604) | 2026-11-12 | [`llm-judge-rubber-stamp/`](./llm-judge-rubber-stamp) |
 | [I Showed My Coding Agent Its Own Bug. It Copied the Bug Twice.](https://medium.com/@singhalpriyansh58/i-showed-my-coding-agent-its-own-bug-it-copied-the-bug-twice-099bd2d11ce4) | 2026-11-18 | [`retry-made-it-worse/`](./retry-made-it-worse) |
 | [Adding a Style Guide Made My Coding Agent Reintroduce a Bug](https://medium.com/@singhalpriyansh58/adding-a-style-guide-made-my-coding-agent-reintroduce-a-bug-224bd5506b46) | 2026-11-25 | [`coding-agent-instructions-experiment/`](./coding-agent-instructions-experiment) |
-| I Swapped My AI's Unit Tests for Property Tests. It Caught Fewer Bugs. | Pending (link added once published) | [`proptest-exp/`](./proptest-exp) |
+| [I Swapped My AI's Unit Tests for Property Tests. It Caught Fewer Bugs.](https://medium.com/@singhalpriyansh58/i-swapped-my-ais-unit-tests-for-property-tests-it-caught-fewer-bugs-6e14caf7720b) | 2026-12-02 | [`proptest-exp/`](./proptest-exp) |
 
 Each folder is self-contained: its own `README.md`, `methodology.md`, raw results, analysis,
 and license, exactly as it would be as a standalone repo — nothing shared or cross-referenced
