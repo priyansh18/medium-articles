@@ -16,6 +16,7 @@ instead of a new standalone repo each time.
 | [I Showed My Coding Agent Its Own Bug. It Copied the Bug Twice.](https://medium.com/@singhalpriyansh58/i-showed-my-coding-agent-its-own-bug-it-copied-the-bug-twice-099bd2d11ce4) | 2026-11-18 | [`retry-made-it-worse/`](./retry-made-it-worse) |
 | [Adding a Style Guide Made My Coding Agent Reintroduce a Bug](https://medium.com/@singhalpriyansh58/adding-a-style-guide-made-my-coding-agent-reintroduce-a-bug-224bd5506b46) | 2026-11-25 | [`coding-agent-instructions-experiment/`](./coding-agent-instructions-experiment) |
 | [I Swapped My AI's Unit Tests for Property Tests. It Caught Fewer Bugs.](https://medium.com/@singhalpriyansh58/i-swapped-my-ais-unit-tests-for-property-tests-it-caught-fewer-bugs-6e14caf7720b) | 2026-12-02 | [`proptest-exp/`](./proptest-exp) |
+| I Added a Second AI Call to Diagnose the Bug First. It Made Things Worse. | Pending (link added once published) | [`retry-diagnosis-exp/`](./retry-diagnosis-exp) |
 
 Each folder is self-contained: its own `README.md`, `methodology.md`, raw results, analysis,
 and license, exactly as it would be as a standalone repo — nothing shared or cross-referenced
